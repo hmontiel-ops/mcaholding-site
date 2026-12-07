@@ -3,6 +3,13 @@
   "outputDirectory": "public",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/admin",
+      "destination": "https://admin.mcaholding.com.mx",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",

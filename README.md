@@ -19,6 +19,8 @@ npm run dev        # rebuilds public/styles.css on change
 
 Vercel project with the defaults from `vercel.json` (build `npm run build`, output `public`). Every push to `main` deploys.
 
+`/admin` redirects to the ERP at `https://admin.mcaholding.com.mx` (a separate Vercel project, `mca-erp`). The redirect is the `redirects` entry in `vercel.json`.
+
 ## Content
 
 - **Practical Wins** cards come from the Apps Script web app in `site.js` (`WINS_FEED_URL`). The section and its navigation links stay hidden until the feed answers with at least one item.
